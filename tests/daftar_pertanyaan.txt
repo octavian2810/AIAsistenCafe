@@ -1,0 +1,65 @@
+USER QUESTION LIST — CAFE MENU ASSISTANT CHATBOT
+Topic: Menu recommendations based on dietary preferences, allergies, and health needs
+
+This document contains realistic questions that customers will ask the chatbot.
+The knowledge document is structured to answer ALL of these questions.
+
+==================================================================
+CATEGORY 1: VEGAN AND VEGETARIAN QUESTIONS
+==================================================================
+
+1. What menu items are vegan?
+2. What is the difference between vegan and vegetarian options at this cafe?
+3. I am a strict vegan, is there a menu that is completely free from animal products?
+4. Are there plant-based milk options for drinks?
+5. Can you recommend a lunch menu for vegan customers?
+6. Is the vegetable fried rice here really egg-free?
+7. What drinks are safe for vegan customers?
+
+==================================================================
+CATEGORY 2: ALLERGY QUESTIONS
+==================================================================
+
+8. I am allergic to nuts, what menu items are safe for me?
+9. I am allergic to milk and lactose, what food and drinks can I order?
+10. Are there any gluten-free menu options?
+11. I am allergic to eggs, what menu items do not contain eggs?
+12. Is there a risk of cross-contamination for customers with severe allergies?
+13. I am allergic to seafood, what menu items should I avoid?
+14. My husband is allergic to soy, does the edamame menu contain soy?
+
+==================================================================
+CATEGORY 3: DIABETES-FRIENDLY QUESTIONS
+==================================================================
+
+15. What menu items are suitable for people with diabetes?
+16. Are there any sugar-free drinks?
+17. Can you recommend a breakfast menu for people with diabetes?
+18. Are there any desserts that are safe for people with diabetes?
+19. What coffee drinks are low in sugar?
+20. How much sugar does the chia pudding contain?
+21. Is oat milk better for people with diabetes compared to regular milk?
+
+==================================================================
+CATEGORY 4: GENERAL MENU QUESTIONS
+==================================================================
+
+22. What heavy meal options are available?
+23. Can you recommend a breakfast menu?
+24. Can you recommend a lunch menu?
+25. What light snacks are available?
+26. What desserts are available?
+27. What is the most affordable item on the menu?
+28. What is the most popular menu item?
+
+==================================================================
+CATEGORY 5: SPECIAL PREFERENCE QUESTIONS
+==================================================================
+
+29. I am on a low-calorie diet, what menu items are suitable for me?
+30. Are there any high-protein menu options?
+31. What menu items are suitable for children?
+32. I don't like coffee, what drinks can I try?
+33. Are there any caffeine-free menu options?
+34. I am pregnant, what drinks are safe for me?
+35. What menu items can be ordered by customers with lactose intolerance?

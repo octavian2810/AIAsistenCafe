@@ -1,0 +1,656 @@
+KNOWLEDGE BASE MENU — OASE CAFE
+Cafe Name: Oase Cafe
+This document is the official reference for the AI assistant to provide
+menu recommendations to customers based on dietary preferences, allergies,
+and health needs.
+
+DIETARY LABEL GUIDE:
+- VEGAN: Contains no animal products whatsoever (no meat, fish, milk,
+  eggs, honey, or derivatives)
+- VEGETARIAN: Contains no meat or fish, but may contain milk and eggs
+- GLUTEN FREE: Contains no wheat, barley, or rye. However, customers
+  with high sensitivity should confirm due to cross-contamination risk
+- DIABETIC FRIENDLY: Low sugar, low glycemic index, and high fiber.
+  Diabetic customers are still advised to consult their doctor
+- LACTOSE FREE: Contains no milk or dairy products
+- NUT FREE: Contains no peanuts or tree nuts
+
+IMPORTANT ALLERGY NOTE:
+Even if a menu item does not use a specific allergen, cross-contamination
+may still occur as the kitchen processes various ingredients simultaneously.
+Customers with severe allergies are advised to inform the cafe staff
+directly before ordering.
+
+==================================================================
+CATEGORY 1: COFFEE DRINKS
+==================================================================
+
+---
+
+MENU: Americano
+Price: IDR 28,000
+Description: Espresso with hot water, strong and clean coffee flavor without milk.
+
+Ingredients:
+- Espresso coffee beans
+- Hot water
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+- DIABETIC FRIENDLY (without added sugar)
+
+Allergens: No major allergens
+Caffeine content: High
+Note: Diabetic customers are advised to order without added sugar.
+
+---
+
+MENU: Cappuccino
+Price: IDR 32,000
+Description: Espresso with steamed whole milk and creamy milk foam on top.
+Balanced ratio of espresso and milk, perfect for those who prefer
+a less bitter coffee.
+
+Ingredients:
+- Espresso coffee beans
+- Full cream cow's milk
+
+Dietary Labels:
+- VEGETARIAN
+
+Allergens: CONTAINS MILK (lactose)
+Caffeine content: High
+Note: Not suitable for vegans and lactose intolerant customers.
+Oat milk or almond milk substitute available for an additional IDR 8,000.
+
+---
+
+MENU: Oat Milk Latte
+Price: IDR 38,000
+Description: Espresso with smooth and creamy oat milk. Lighter flavor than
+a regular latte with a natural hint of sweetness from oat.
+
+Ingredients:
+- Espresso coffee beans
+- Oat milk (ingredients: oats, water, vegetable oil)
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: CONTAINS GLUTEN (from oat)
+Caffeine content: High
+Note: Suitable for vegans and lactose intolerant customers. Not suitable
+for gluten free. Oat milk has a higher glycemic index than cow's milk;
+diabetic customers are advised not to add syrup or sugar.
+
+---
+
+MENU: Brown Sugar Milk Coffee
+Price: IDR 35,000
+Description: Espresso with cow's milk and authentic palm sugar, delivering
+a distinctive caramel sweetness and fragrant palm sugar aroma.
+
+Ingredients:
+- Espresso coffee beans
+- Full cream cow's milk
+- Authentic palm sugar
+
+Dietary Labels:
+- VEGETARIAN
+
+Allergens: CONTAINS MILK (lactose)
+Caffeine content: High
+Sugar content: Medium to high (from palm sugar)
+Note: Not suitable for vegans, lactose intolerant customers, and diabetics.
+
+---
+
+MENU: Cold Brew
+Price: IDR 35,000
+Description: Cold-steeped coffee processed for 12 hours, resulting in a smooth,
+non-acidic, and rich coffee flavor with high caffeine. Served with ice.
+
+Ingredients:
+- Coffee beans
+- Cold water
+- Ice cubes
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+- DIABETIC FRIENDLY (without added sugar)
+
+Allergens: No major allergens
+Caffeine content: Very high
+Note: Not recommended for pregnant or breastfeeding women due to
+very high caffeine content.
+
+==================================================================
+CATEGORY 2: NON-COFFEE DRINKS
+==================================================================
+
+---
+
+MENU: Oat Milk Matcha Latte
+Price: IDR 40,000
+Description: Premium Japanese matcha powder whisked together with warm or cold
+oat milk. Earthy and slightly bitter matcha flavor paired with the
+smoothness of oat milk.
+
+Ingredients:
+- Japanese matcha powder
+- Oat milk
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: CONTAINS GLUTEN (from oat)
+Caffeine content: Low to medium (from matcha)
+Note: Suitable for customers looking to reduce caffeine. Suitable for
+vegans and lactose intolerant customers. Not suitable for gluten free.
+
+---
+
+MENU: Chamomile Herbal Tea
+Price: IDR 25,000
+Description: Pure chamomile tea brewed with hot water. Soft and soothing floral
+flavor, caffeine-free.
+
+Ingredients:
+- Dried chamomile flowers
+- Hot water
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+- DIABETIC FRIENDLY (without added sugar)
+
+Allergens: No major allergens
+Caffeine content: CAFFEINE FREE
+Note: Highly suitable for pregnant women, elderly customers, and diabetics.
+Safe to consume at night.
+
+---
+
+MENU: Fresh Orange Juice
+Price: IDR 28,000
+Description: Freshly squeezed orange juice directly from fresh fruit,
+with no added sugar or preservatives.
+
+Ingredients:
+- Fresh oranges
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: No major allergens
+Caffeine content: CAFFEINE FREE
+Note: Contains natural fruit sugar. Diabetic customers are advised
+to consume in limited portions and consult their doctor.
+
+---
+
+MENU: Mango Banana Smoothie
+Price: IDR 38,000
+Description: A blend of fresh mango and banana, with no added sugar or milk.
+Natural creamy texture from banana.
+
+Ingredients:
+- Fresh mango
+- Banana
+- Coconut water (as liquid base)
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: No major allergens
+Caffeine content: CAFFEINE FREE
+Note: Contains fairly high natural fruit sugar. Diabetic customers
+are advised to consult their doctor before consuming.
+
+==================================================================
+CATEGORY 3: MAIN MEALS
+==================================================================
+
+---
+
+MENU: Vegetable Fried Rice
+Price: IDR 42,000
+Description: Fried rice with a mix of fresh vegetables: carrots, peas, corn,
+green beans, and spring onions. Cooked with soy sauce and spices, without eggs.
+
+Ingredients:
+- White rice
+- Carrots
+- Green peas
+- Sweet corn
+- Green beans
+- Spring onions
+- Soy sauce (contains soy and gluten)
+- Vegetable oil
+- Garlic, shallots, chili
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: CONTAINS SOY and GLUTEN (from soy sauce)
+Note: Does not contain eggs by default. If a customer is allergic to
+soy or gluten, inform the staff as soy sauce contains both.
+
+---
+
+MENU: Chicken Fried Rice
+Price: IDR 48,000
+Description: Fried rice with seasoned chicken pieces, scrambled eggs, and vegetables.
+Served with crackers and pickles.
+
+Ingredients:
+- White rice
+- Chicken meat
+- Chicken eggs
+- Carrots, green beans, spring onions
+- Soy sauce (contains soy and gluten)
+- Crackers (contains gluten)
+- Vegetable oil, spices
+
+Dietary Labels:
+- No special dietary label (contains meat and eggs)
+
+Allergens: CONTAINS EGGS, SOY, GLUTEN
+Note: Not suitable for vegans, vegetarians, egg allergy, gluten allergy,
+or soy allergy.
+
+---
+
+MENU: Quinoa Salad Bowl
+Price: IDR 55,000
+Description: Fresh salad bowl with quinoa, mixed greens, cherry tomatoes,
+avocado, cucumber, and lemon olive oil dressing. A complete plant-based protein source.
+
+Ingredients:
+- Quinoa
+- Mixed greens
+- Cherry tomatoes
+- Avocado
+- Cucumber
+- Sweet corn
+- Dressing: olive oil, lemon juice, salt, pepper, oregano
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+- DIABETIC FRIENDLY (low glycemic index, high fiber)
+
+Allergens: No major allergens
+Note: This menu is one of the most complete options for customers with
+various dietary needs at once. Highly recommended for diabetics,
+vegans, and those on a gluten-free diet.
+
+---
+
+MENU: Falafel Wrap
+Price: IDR 52,000
+Description: Wheat tortilla filled with falafel (fried Middle Eastern chickpea balls),
+lettuce, tomato, cucumber, and tahini sauce.
+
+Ingredients:
+- Wheat tortilla
+- Falafel (main ingredients: chickpeas, garlic, parsley, spices)
+- Lettuce
+- Tomato
+- Cucumber
+- Tahini sauce (ingredients: sesame, lemon juice, garlic)
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+
+Allergens: CONTAINS GLUTEN (from wheat tortilla), CONTAINS SESAME (from tahini)
+Note: Chickpeas are different from peanuts — safe for peanut allergy.
+However, contains sesame which can be an allergen for some people.
+Not suitable for gluten free.
+
+---
+
+MENU: Pasta Aglio Olio
+Price: IDR 48,000
+Description: Spaghetti pasta with olive oil, garlic, dried red chili,
+and a sprinkle of parmesan cheese. Simple yet rich in flavor.
+
+Ingredients:
+- Spaghetti (contains gluten)
+- Extra virgin olive oil
+- Garlic
+- Dried red chili
+- Parmesan cheese (contains milk)
+- Parsley
+
+Dietary Labels:
+- VEGETARIAN
+
+Allergens: CONTAINS GLUTEN (pasta), CONTAINS MILK (parmesan)
+Note: Not suitable for vegans (contains cheese), lactose intolerant
+customers, and gluten free. Available without cheese (making it
+vegan-friendly) by informing the staff.
+
+==================================================================
+CATEGORY 4: SNACKS AND LIGHT BITES
+==================================================================
+
+---
+
+MENU: Boiled Edamame
+Price: IDR 22,000
+Description: Edamame (young soybeans) boiled with sea salt. A simple snack,
+high in plant-based protein and fiber.
+
+Ingredients:
+- Edamame (young soybeans)
+- Sea salt
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE (tree nuts)
+
+Allergens: CONTAINS SOY
+Note: Edamame is soybean. Customers with soy allergy must avoid this menu.
+However, it is safe for peanut allergy as edamame is not a peanut.
+Good for diabetics as it is rich in fiber and protein.
+
+---
+
+MENU: Herb Roasted Potatoes
+Price: IDR 28,000
+Description: Potatoes roasted with olive oil, rosemary, salt, and pepper.
+Healthier than fried potatoes as they are roasted, not fried.
+
+Ingredients:
+- Potatoes
+- Olive oil
+- Dried rosemary
+- Salt, pepper
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: No major allergens
+Note: Suitable for vegan and gluten free customers. Diabetic customers
+are advised to consume in limited portions as potatoes contain
+carbohydrates with a medium to high glycemic index.
+
+---
+
+MENU: Tomato Bruschetta
+Price: IDR 32,000
+Description: Toasted sourdough bread topped with fresh tomatoes, garlic,
+fresh basil leaves, and olive oil.
+
+Ingredients:
+- Sourdough bread (contains gluten)
+- Fresh tomatoes
+- Garlic
+- Fresh basil leaves
+- Olive oil
+- Salt, pepper
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE
+
+Allergens: CONTAINS GLUTEN (sourdough bread)
+Note: Suitable for vegans but not for gluten free customers.
+
+==================================================================
+CATEGORY 5: DESSERTS
+==================================================================
+
+---
+
+MENU: Coconut Chia Pudding
+Price: IDR 35,000
+Description: Chia seeds soaked overnight in pure coconut milk, served with
+fresh fruit toppings (mango, strawberry, or banana depending on season)
+and a little honey or agave syrup.
+
+Ingredients:
+- Chia seeds
+- Pure coconut milk
+- Seasonal fresh fruits
+- Topping choice: honey (not vegan) or agave syrup (vegan)
+
+Dietary Labels:
+- VEGAN (if choosing agave syrup topping)
+- VEGETARIAN
+- GLUTEN FREE
+- LACTOSE FREE
+- NUT FREE
+- DIABETIC FRIENDLY (high fiber, low glycemic index, sugar can be minimized)
+
+Allergens: No major allergens
+Note: For vegan customers, request agave syrup topping instead of honey.
+For diabetics, request without sweet topping or with minimal fruit portion.
+This is one of the best desserts for diabetics as chia seeds are
+very high in fiber and slow down sugar absorption.
+
+---
+
+MENU: Overnight Oats
+Price: IDR 38,000
+Description: Oats soaked overnight with oat milk, chia seeds, and vanilla,
+served cold with granola and fresh fruit toppings.
+
+Ingredients:
+- Rolled oats (contains gluten)
+- Oat milk
+- Chia seeds
+- Vanilla extract
+- Granola (contains gluten, may contain nuts)
+- Fresh fruits
+- Agave syrup (optional)
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE (confirm that granola is nut free)
+
+Allergens: CONTAINS GLUTEN (oats and granola)
+Note: Not suitable for gluten free customers. Granola may contain nuts
+depending on the variant used; inform the staff if you have a nut allergy.
+Good for diabetics without agave syrup as oats have a medium glycemic
+index and are rich in beta-glucan fiber.
+
+---
+
+MENU: Banana Nice Cream
+Price: IDR 32,000
+Description: Ice cream made from blended frozen bananas until it reaches
+an ice cream-like texture, with no added milk, sugar, or preservatives.
+Served with dark chocolate and granola toppings.
+
+Ingredients:
+- Ripe frozen bananas
+- 70% dark chocolate
+- Granola
+
+Dietary Labels:
+- VEGAN
+- VEGETARIAN
+- LACTOSE FREE
+- NUT FREE (confirm that granola is nut free)
+
+Allergens: CONTAINS GLUTEN (granola), may contain nuts (from granola)
+Note: All sugar comes purely from bananas, no added sugar.
+Diabetic customers are advised to consume in small portions as
+bananas contain natural sugar.
+
+---
+
+MENU: Strawberry Cheesecake
+Price: IDR 45,000
+Description: Classic cheesecake with a biscuit base, smooth cream cheese layer,
+and fresh strawberry jam topping.
+
+Ingredients:
+- Cream cheese (contains milk)
+- Graham cracker biscuits (contains gluten)
+- Butter (contains milk)
+- Sugar
+- Eggs
+- Strawberry jam
+
+Dietary Labels:
+- VEGETARIAN
+
+Allergens: CONTAINS MILK, GLUTEN, EGGS
+Sugar content: High
+Note: Not suitable for vegans, lactose intolerant customers, gluten free,
+egg allergy, and diabetics due to high sugar and saturated fat content.
+
+==================================================================
+SUMMARY OF RECOMMENDATIONS BY NEED
+==================================================================
+
+---
+
+RECOMMENDATIONS FOR VEGAN CUSTOMERS:
+
+Drinks: Americano, Cold Brew, Oat Milk Latte, Oat Milk Matcha Latte,
+Chamomile Herbal Tea, Fresh Orange Juice, Mango Banana Smoothie
+
+Main Meals: Vegetable Fried Rice, Quinoa Salad Bowl, Falafel Wrap,
+Pasta Aglio Olio (without cheese, confirm with staff)
+
+Snacks: Boiled Edamame, Herb Roasted Potatoes, Tomato Bruschetta
+
+Desserts: Coconut Chia Pudding (choose agave syrup), Overnight Oats,
+Banana Nice Cream
+
+---
+
+RECOMMENDATIONS FOR DIABETIC CUSTOMERS:
+
+Best options (low sugar, high fiber, low glycemic index):
+- Americano or Cold Brew (without sugar)
+- Chamomile Herbal Tea
+- Quinoa Salad Bowl
+- Boiled Edamame
+- Coconut Chia Pudding (without sweet topping)
+
+Avoid:
+- Brown Sugar Milk Coffee (high sugar)
+- Smoothies and Fruit Juices (high natural sugar)
+- Strawberry Cheesecake (high sugar)
+- Banana Nice Cream (consume in limited portions)
+
+Note: Diabetic customers are always advised to consult their doctor
+regarding their diet. These recommendations are general guidelines,
+not medical advice.
+
+---
+
+RECOMMENDATIONS FOR GLUTEN FREE CUSTOMERS:
+
+Safe to consume:
+- Americano, Cold Brew, Orange Juice, Smoothie, Herbal Tea, Oat Milk Matcha Latte
+- Quinoa Salad Bowl
+- Boiled Edamame
+- Herb Roasted Potatoes
+- Coconut Chia Pudding
+
+Caution (contains gluten):
+- Oat Milk Latte, Falafel Wrap, Vegetable Fried Rice (soy sauce), Pasta,
+  Bruschetta, Overnight Oats, Banana Nice Cream (granola), Cheesecake
+
+---
+
+RECOMMENDATIONS FOR NUT ALLERGY CUSTOMERS:
+
+Safe to consume (free from peanuts and tree nuts):
+- All coffee and drink menus (except those containing almond milk if available)
+- Vegetable Fried Rice, Chicken Fried Rice, Quinoa Salad Bowl
+- Herb Roasted Potatoes, Tomato Bruschetta
+- Coconut Chia Pudding
+
+Needs confirmation (granola may contain nuts):
+- Overnight Oats, Banana Nice Cream
+
+Avoid:
+- Edamame (contains soy; inform staff if specifically allergic to soy)
+
+---
+
+RECOMMENDATIONS FOR CUSTOMERS WITH MILK ALLERGY AND LACTOSE INTOLERANCE:
+
+Safe to consume:
+- Americano, Cold Brew, Oat Milk Latte, Oat Milk Matcha Latte,
+  Herbal Tea, Orange Juice, Smoothie
+- Vegetable Fried Rice, Quinoa Salad Bowl, Falafel Wrap
+- Edamame, Roasted Potatoes, Bruschetta
+- Coconut Chia Pudding, Overnight Oats, Banana Nice Cream
+
+Avoid:
+- Cappuccino, Brown Sugar Milk Coffee, Pasta Aglio Olio, Strawberry Cheesecake
+
+---
+
+RECOMMENDATIONS FOR PREGNANT CUSTOMERS:
+
+Recommended:
+- Chamomile Herbal Tea (caffeine free)
+- Fresh Orange Juice
+- Quinoa Salad Bowl
+- Fully cooked food
+
+Avoid or limit:
+- Cold Brew (very high caffeine)
+- Americano, Cappuccino, Brown Sugar Milk Coffee, Matcha (contain caffeine)
+- Consult your obstetrician for more specific dietary guidance
+
+---
+
+CONTACT AND ORDER INFORMATION:
+
+For more information about ingredients, allergens, or special dietary needs,
+customers can contact our cafe staff directly. We are happy to help
+customize the menu to suit your needs.
